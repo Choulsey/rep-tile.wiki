@@ -1,2 +1,2 @@
-* [Arbitrary Link Text](test page)
-* Two
+* [Test page](test page)
+* [Home](Home)
